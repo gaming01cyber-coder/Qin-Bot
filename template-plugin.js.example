@@ -1,0 +1,19 @@
+// Template plugin Qin-Bot.
+// Salin ke plugins/<kategori>/<command>.js lalu sesuaikan.
+// Kategori mengikuti nama folder, bingkai otomatis dari lib/frame.js.
+const { frame } = require('../../lib/frame')
+
+module.exports = {
+    name: 'contoh',                    // command utama (tampil di menu)
+    command: ['contoh', 'aliasnya'],   // alias tetap jalan, tidak tampil di menu
+    category: 'fun',                   // samakan dengan nama folder
+    description: 'Penjelasan singkat buat !help contoh',
+
+    async execute(sock, m, args) {
+        // Cara paling gampang: m.reply otomatis berbingkai + reply status
+        await m.reply('Halo! Ini contoh plugin.')
+
+        // Kalau mau judul bingkai sendiri:
+        // await sock.sendMessage(m.chat, { text: frame('CONTOH', ['Isi pesan']) }, { quoted: m })
+    },
+}

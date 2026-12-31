@@ -1,0 +1,24 @@
+{
+  "name": "qin-bot",
+  "version": "2.1.0",
+  "description": "Qin-Bot WhatsApp (Baileys), struktur modular per kategori",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "DAMNST",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.4",
+    "axios": "^1.16.1",
+    "cheerio": "^1.0.0",
+    "google-it": "^1.6.4",
+    "jimp": "^0.22.12",
+    "pino": "^10.3.1",
+    "ws": "^8.23.4"
+  }
+}

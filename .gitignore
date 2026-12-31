@@ -1,0 +1,7 @@
+node_modules/
+auth/
+session/
+tmp/*
+!tmp/.gitkeep
+db/*.json
+*.zip
